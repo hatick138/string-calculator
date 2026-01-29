@@ -428,7 +428,7 @@ namespace StringCalculator
 		{
 			if (!isANumberOrParentheses(*i))
 			{
-				if (*i != '-' && (i == str.begin() || !isANumberOrParentheses(*(i - 1))) || *(i - 1) == '(')
+				if (*i != '-' && ((i == str.begin() || !isANumberOrParentheses(*(i - 1))) || *(i - 1) == '('))
 					return false;
 				if (i != str.end() - 1 && *(i + 1) != '-' && !isANumberOrParentheses(*(i + 1)))
 					return false;
