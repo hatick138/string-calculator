@@ -13,10 +13,10 @@ int main()
 	using namespace StringCalculator;
 
 	std::cout << "This is a calculator. Wow.\n"
-				 "Supported operations: +, -, *, / (or :), ^\n"
-				 "You can also enter 'pi' into expression\n"
+				 "Supported operations: +, -, *, / (or :), ^.\n"
+				 "You can also enter 'pi' into expression.\n"
 				 "If you typed something wrong, we will not forget it.\n"
-				 "Note the floating point error: the result is not guaranteed to be correct\n"
+				 "Note the floating point error: the result is not guaranteed to be correct.\n"
 				 "Type 'exit' to exit the program.\n"
 				 "\n";
 
